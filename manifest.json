@@ -1,0 +1,10 @@
+{
+  "name": "Bản Vẽ Kĩ Thuật Vip",
+  "short_name": "Bản Vẽ Vip",
+  "description": "Ứng dụng vẽ kỹ thuật & địa chất công trình di động chuẩn TCVN (A0–A3, tỉ lệ 1:100–1:3000)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0c0c0e",
+  "theme_color": "#0c0c0e",
+  "orientation": "any"
+}
